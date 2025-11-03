@@ -59,12 +59,12 @@
   transform: translateY(-5px);
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
 }
-
-.skill-item i {
-  font-size: 40px;
-  margin-bottom: 10px;
-  transition: transform 0.4s ease, box-shadow 0.4s ease;
+.skill-item i{
+  font-size:32px;
+  margin-right:8px;
 }
+
+
 
 /* Pulse & Glow Animation */
 .skill-item:hover i {
@@ -738,3 +738,19 @@
 }
 
 /* *********header */
+.fa-bootstrap{ color:#7952B3; }
+.fa-fire{
+  color:#FFCA28; /* firebase yellow */
+}
+.fa-git-alt{ color:#F05033; }     /* git */
+.fa-github{ color:#171515; }      /* github */
+.fa-paper-plane{ color:#FF6C37;}  /* postman */
+/* .fa-code{ color:#1066A4; } */
+.fa-sitemap{ color:#00A37A; }
+/* jquery */
+.skill-item img.skill-icon{
+  width:32px;
+  height:32px;   /* optional */
+  margin-right:8px;
+}
+/* react router  */
